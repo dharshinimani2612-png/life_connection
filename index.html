@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LifeConnect - Blood Donation</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+  <script type="module" src="script.js"></script>
+</head>
+
+<body>
+
+<header>
+  <h2>❤️ LifeConnect</h2>
+  <p>Donate Blood, Save Lives</p>
+</header>
+
+<main>
+
+  <!-- LOGIN -->
+  <section id="loginSection" class="panel">
+    <h2>Login</h2>
+
+    <input id="loginEmail" type="email" placeholder="Email">
+    <input id="loginPassword" type="password" placeholder="Password">
+
+    <button id="loginBtn">Login</button>
+
+    <p>New user?
+      <a href="#" id="showRegister">Register here</a>
+    </p>
+
+    <p id="loginMessage"></p>
+  </section>
+
+  <!-- REGISTER -->
+  <section id="registerSection" class="panel hidden">
+    <h2>Create Account</h2>
+
+    <input id="registerName" placeholder="Full Name">
+    <input id="registerEmail" type="email" placeholder="Email">
+    <input id="registerPassword" type="password"
+      placeholder="Password">
+
+    <button id="registerBtn">Register</button>
+
+    <p>Already registered?
+      <a href="#" id="showLogin">Login</a>
+    </p>
+
+    <p id="registerMessage"></p>
+  </section>
+
+  <!-- DASHBOARD -->
+  <section id="dashboardSection" class="hidden">
+
+    <div class="welcome">
+      <h2>Welcome to LifeConnect ❤️</h2>
+      <p>Be a donor. Be someone's hope.</p>
+      <button id="logoutBtn">Logout</button>
+    </div>
+
+    <!-- DONOR REGISTRATION -->
+    <section class="panel">
+      <h2>Register as Blood Donor</h2>
+
+      <input id="donorName" placeholder="Donor Name">
+
+      <select id="donorDistrict">
+        <option value="">Select District</option>
+      </select>
+
+      <select id="donorBlood">
+        <option value="">Select Blood Group</option>
+        <option>A+</option>
+        <option>A-</option>
+        <option>B+</option>
+        <option>B-</option>
+        <option>O+</option>
+        <option>O-</option>
+        <option>AB+</option>
+        <option>AB-</option>
+      </select>
+
+      <label class="consent">
+        <input type="checkbox" id="donorConsent">
+        I agree to share my name, district and blood group
+        with signed-in LifeConnect users.
+      </label>
+
+      <button id="donorBtn">Register Donor</button>
+      <p id="donorMessage"></p>
+    </section>
+
+    <!-- SEARCH -->
+    <section class="panel">
+      <h2>Find Blood Donors</h2>
+
+      <select id="searchDistrict">
+        <option value="">Select District</option>
+      </select>
+
+      <select id="searchBlood">
+        <option value="">Select Blood Group</option>
+        <option>A+</option>
+        <option>A-</option>
+        <option>B+</option>
+        <option>B-</option>
+        <option>O+</option>
+        <option>O-</option>
+        <option>AB+</option>
+        <option>AB-</option>
+      </select>
+
+      <button id="searchBtn">Search Donors</button>
+
+      <div id="donorResults"></div>
+    </section>
+
+    <!-- TAMIL NADU MAP -->
+    <section class="panel">
+      <h2>🗺️ Tamil Nadu Blood Donor Map</h2>
+      <p>Select a district to view its location.</p>
+      <div id="map"></div>
+      <p id="mapMessage"></p>
+    </section>
+
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2026 LifeConnect | Blood Donation Website</p>
+</footer>
+
+<!-- Leaflet JS -->
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+</body>
+</html>
